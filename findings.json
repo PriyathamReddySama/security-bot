@@ -1,0 +1,8 @@
+{
+    "severity": "Critical",
+    "type": "SQL Injection",
+    "file": "app.py",
+    "line": 45,
+    "description": "Unsanitized user input is used in SQL query",
+    "recommendation": "Use parameterized queries"
+}

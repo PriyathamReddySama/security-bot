@@ -1,0 +1,5 @@
+user_input = input("Enter username: ")
+
+query = f"SELECT * FROM users WHERE username='{user_input}'"
+
+print(query)
